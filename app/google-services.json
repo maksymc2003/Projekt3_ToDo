@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "987560701422",
+    "project_id": "to-do-studia-507e1",
+    "storage_bucket": "to-do-studia-507e1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:987560701422:android:257e7df32da9979b6932ff",
+        "android_client_info": {
+          "package_name": "com.example.todo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDL_uXaUekiVEGLp5JM7pF4nHgR8nTzCJc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
